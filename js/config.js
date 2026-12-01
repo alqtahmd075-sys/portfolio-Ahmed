@@ -286,6 +286,198 @@ CONFIG.certificates = [
     },
     image: "assets/images/certificates/7d-summit-zawolf.jpeg",
     certificateLink: ""
+  },
+  {
+    title: { ar: "English Speaking", en: "English Speaking" },
+    organization: { ar: "Mindluster", en: "Mindluster" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة English Speaking صادرة عن Mindluster، بتاريخ 30/11/2026.",
+      en: "Certificate: English Speaking. Issued by Mindluster on 30/11/2026."
+    },
+    image: "assets/images/certificates/english-speaking-mindluster.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "Align objects to cells in Excel", en: "Align objects to cells in Excel" },
+    organization: { ar: "Mindluster", en: "Mindluster" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة Align objects to cells in Excel صادرة عن Mindluster، بتاريخ 30/11/2026.",
+      en: "Certificate: Align objects to cells in Excel. Issued by Mindluster on 30/11/2026."
+    },
+    image: "assets/images/certificates/excel-align-objects-mindluster.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "Data Storytelling Basics", en: "Data Storytelling Basics" },
+    organization: { ar: "HP LIFE — HP Foundation", en: "HP LIFE — HP Foundation" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة Data Storytelling Basics صادرة عن HP LIFE — HP Foundation، بتاريخ 30/11/2026.",
+      en: "Certificate: Data Storytelling Basics. Issued by HP LIFE — HP Foundation on 30/11/2026."
+    },
+    image: "assets/images/certificates/data-storytelling-hp-life.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "HTML", en: "HTML" },
+    organization: { ar: "TeraCourses", en: "TeraCourses" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة HTML صادرة عن TeraCourses، بتاريخ 30/11/2026.",
+      en: "Certificate: HTML. Issued by TeraCourses on 30/11/2026."
+    },
+    image: "assets/images/certificates/html-teracourses.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "An introduction to software development", en: "An introduction to software development" },
+    organization: { ar: "OpenLearn — The Open University", en: "OpenLearn — The Open University" },
+    date: "30/11/2026",
+    duration: { ar: "6 ساعات", en: "6 hours" },
+    description: {
+      ar: "شهادة An introduction to software development صادرة عن OpenLearn — The Open University، بتاريخ 30/11/2026.",
+      en: "Certificate: An introduction to software development. Issued by OpenLearn — The Open University on 30/11/2026."
+    },
+    image: "assets/images/certificates/intro-software-development-openlearn.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "How do I Nurture Neurodivergent Talent in an Inclusive Workplace?", en: "How do I Nurture Neurodivergent Talent in an Inclusive Workplace?" },
+    organization: { ar: "UNICEF — Agora", en: "UNICEF — Agora" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة How do I Nurture Neurodivergent Talent in an Inclusive Workplace? صادرة عن UNICEF — Agora، بتاريخ 30/11/2026.",
+      en: "Certificate: How do I Nurture Neurodivergent Talent in an Inclusive Workplace?. Issued by UNICEF via Agora on 30/11/2026."
+    },
+    image: "assets/images/certificates/agora-neurodivergent-talent-unicef.jpeg",
+    certificateLink: "https://agora.unicef.org/admin/tool/certificate/view.php?code=4576521997AI"
+  },
+  {
+    title: { ar: "Fundamentals of Agents — Hugging Face Agents Course", en: "Fundamentals of Agents — Hugging Face Agents Course" },
+    organization: { ar: "Hugging Face", en: "Hugging Face" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة Fundamentals of Agents — Hugging Face Agents Course صادرة عن Hugging Face، بتاريخ 30/11/2026.",
+      en: "Certificate: Fundamentals of Agents — Hugging Face Agents Course. Issued by Hugging Face on 30/11/2026."
+    },
+    image: "assets/images/certificates/huggingface-agents-fundamentals.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "UI and UX Design Associate", en: "UI and UX Design Associate" },
+    organization: { ar: "insiderOne University", en: "insiderOne University" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة UI and UX Design Associate صادرة عن insiderOne University، بتاريخ 30/11/2026.",
+      en: "Certificate: UI and UX Design Associate. Issued by insiderOne University on 30/11/2026."
+    },
+    image: "assets/images/certificates/insiderone-uiux-associate.jpeg",
+    certificateLink: "https://insiderone.in/c/IO-UXD-3FVL5G4X"
+  },
+  {
+    title: { ar: "Getting Started with Semrush", en: "Getting Started with Semrush" },
+    organization: { ar: "Semrush Academy", en: "Semrush Academy" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة Getting Started with Semrush صادرة عن Semrush Academy، بتاريخ 30/11/2026.",
+      en: "Certificate: Getting Started with Semrush. Issued by Semrush Academy on 30/11/2026."
+    },
+    image: "assets/images/certificates/semrush-getting-started.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "Coronavirus - What you need to know", en: "Coronavirus - What you need to know" },
+    organization: { ar: "Alison", en: "Alison" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة Coronavirus - What you need to know صادرة عن Alison، بتاريخ 30/11/2026.",
+      en: "Certificate: Coronavirus - What you need to know. Issued by Alison on 30/11/2026."
+    },
+    image: "assets/images/certificates/alison-coronavirus.jpeg",
+    certificateLink: "https://alison.com/verify/99ac7e5044"
+  },
+  {
+    title: { ar: "Introduction to Child Protection", en: "Introduction to Child Protection" },
+    organization: { ar: "UNICEF — DisasterReady", en: "UNICEF — DisasterReady" },
+    date: "30/11/2026",
+    duration: { ar: "30 دقيقة", en: "30 minutes" },
+    description: {
+      ar: "شهادة Introduction to Child Protection صادرة عن UNICEF — DisasterReady، بتاريخ 30/11/2026.",
+      en: "Certificate: Introduction to Child Protection. Issued by UNICEF via DisasterReady on 30/11/2026."
+    },
+    image: "assets/images/certificates/disasterready-child-protection-unicef.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "Encoder-Decoder Architecture", en: "Encoder-Decoder Architecture" },
+    organization: { ar: "Google Cloud — Simplilearn SkillUP", en: "Google Cloud — Simplilearn SkillUP" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة Encoder-Decoder Architecture صادرة عن Google Cloud — Simplilearn SkillUP، بتاريخ 30/11/2026.",
+      en: "Certificate: Encoder-Decoder Architecture. Issued by Google Cloud — Simplilearn SkillUP on 30/11/2026."
+    },
+    image: "assets/images/certificates/simplilearn-encoder-decoder-google-cloud.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "Social Media Certified", en: "Social Media Certified" },
+    organization: { ar: "HubSpot Academy", en: "HubSpot Academy" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة Social Media Certified صادرة عن HubSpot Academy، بتاريخ 30/11/2026.",
+      en: "Certificate: Social Media Certified. Issued by HubSpot Academy on 30/11/2026."
+    },
+    image: "assets/images/certificates/hubspot-social-media-certified.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "PRDV251: Introduction to HTML and CSS", en: "PRDV251: Introduction to HTML and CSS" },
+    organization: { ar: "Saylor University", en: "Saylor University" },
+    date: "30/11/2026",
+    duration: { ar: "15 ساعة", en: "15 hours" },
+    description: {
+      ar: "شهادة PRDV251: Introduction to HTML and CSS صادرة عن Saylor University، بتاريخ 30/11/2026.",
+      en: "Certificate: PRDV251: Introduction to HTML and CSS. Issued by Saylor University on 30/11/2026."
+    },
+    image: "assets/images/certificates/saylor-html-css-prdv251.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "Data Analytics Essentials", en: "Data Analytics Essentials" },
+    organization: { ar: "Cisco Networking Academy", en: "Cisco Networking Academy" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة Data Analytics Essentials صادرة عن Cisco Networking Academy، بتاريخ 30/11/2026.",
+      en: "Certificate: Data Analytics Essentials. Issued by Cisco Networking Academy on 30/11/2026."
+    },
+    image: "assets/images/certificates/data-analytics-essentials-cisco.jpeg",
+    certificateLink: ""
+  },
+  {
+    title: { ar: "What We Stand For: Essentials of Children's Rights", en: "What We Stand For: Essentials of Children's Rights" },
+    organization: { ar: "UNICEF — عبر منصة Agora", en: "UNICEF via Agora" },
+    date: "30/11/2026",
+    duration: "",
+    description: {
+      ar: "شهادة What We Stand For: Essentials of Children's Rights صادرة عن UNICEF — عبر منصة Agora، بتاريخ 30/11/2026.",
+      en: "Certificate: What We Stand For: Essentials of Children's Rights. Issued by UNICEF via Agora on 30/11/2026."
+    },
+    image: "assets/images/certificates/childrens-rights-unicef-agora.jpg",
+    certificateLink: "https://agora.unicef.org/admin/tool/certificate/view.php?code=5168056733AI"
   }
   /* ---------- قالب شهادة جديدة (انسخه وألصقه داخل المصفوفة أعلاه) ----------
   ,
