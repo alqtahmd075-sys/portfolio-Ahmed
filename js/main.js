@@ -427,7 +427,7 @@ function openCvViewer(){
       stage.innerHTML = '';
       stage.appendChild(frame);
       frame.style.display = '';
-      if (!frame.getAttribute('src')) frame.src = fileUrl + '#view=FitH';
+      if (!frame.getAttribute('src')) frame.src = 'https://mozilla.github.io/pdf.js/web/viewer.html?file=' + encodeURIComponent(new URL(fileUrl, location.href).href);
     } else {
       frame.style.display = 'none';
       frame.removeAttribute('src');
