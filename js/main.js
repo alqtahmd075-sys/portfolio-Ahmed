@@ -232,7 +232,7 @@ function renderProjects(){
     return `
     <div class="glass-card project-card reveal">
       ${thumbBlock}
-      <i class="${p.icon} project-icon"></i>
+      ${p.icon ? `<i class="${p.icon} project-icon"></i>` : ''}
       <h3>${esc(tf(p.title))}</h3>
       <p>${esc(tf(p.description))}</p>
       <div class="project-tags">${(p.tags || []).map(tag => `<span>${esc(tag)}</span>`).join('')}</div>
@@ -653,7 +653,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const dl = $('#cv-download');
   if (dl) { dl.href = CONFIG.cv.file; dl.setAttribute('download', CONFIG.cv.downloadName); }
 });
-
 
 
 
