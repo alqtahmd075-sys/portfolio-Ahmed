@@ -438,7 +438,7 @@ function openCvViewer(){
 function closeCvViewer(){ $('#cv-modal').classList.remove('open'); document.body.classList.remove('no-scroll'); }
 function cvZoom(delta){ cvZoomLevel = Math.max(0.5, Math.min(2.5, cvZoomLevel + delta)); $('#cv-frame').style.transform = 'scale(' + cvZoomLevel + ')'; }
 function cvZoomReset(){ cvZoomLevel = 1; $('#cv-frame').style.transform = 'scale(1)'; }
-$('#cv-open-btn').addEventListener('click', openCvViewer);
+/* CV button is a plain link to the PDF */
 
 /* ---------- Mobile menu ---------- */
 const navLinks = $('.nav-links');
