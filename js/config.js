@@ -18,8 +18,8 @@ const CONFIG = {
 
   /* ---------- ملف CV ---------- */
   cv: {
-    file: "assets/cv/Ahmed-Elkot-CV.pdf",
-    downloadName: "Ahmed-Elkot-CV.pdf"
+    file: "assets/cv/4-Ahmed-Mahmoud-CV.pdf",
+    downloadName: "Ahmed-Mahmoud-CV.pdf"
   },
 
   /* ---------- كلمات Typewriter ---------- */
