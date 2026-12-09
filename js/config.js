@@ -43,7 +43,8 @@ const CONFIG = {
     },
     {
       icon: "fas fa-prescription-bottle-medical",
-      title: { ar: "Al-Hady Pharmacies — تطبيق توصيل الأدوية", en: "Al-Hady Pharmacies — Medicine Delivery App" },
+      image: "https://alqtahmd075-sys.github.io/pharmacy/portfolio-pharmacy.svg",
+      title: { ar: "ALHADY Pharmacy — تطبيق توصيل الأدوية", en: "ALHADY Pharmacy — Medicine Delivery App" },
       description: {
         ar: "مشروع UI/UX: تصميم تجربة مستخدم كاملة لتطبيق توصيل أدوية، تشمل شخصية المستخدم (Persona)، وخريطة التعاطف (Empathy Map)، وخريطة رحلة العميل، وتصميمات Wireframe منخفضة الدقة للبحث، وتفاصيل الدواء مع توفره في الفروع القريبة، ورفع الروشتة، والدفع، وتتبع الطلب، والتذكيرات. تم تحويل كل نقطة ألم في خريطة الرحلة إلى حل على مستوى الشاشة، من لحظة الاحتياج وحتى استلام الدواء.",
         en: "UI/UX course project: a complete UX set for a medicine delivery app: user persona, empathy map, customer journey map and low-fidelity wireframes for search, medicine details with nearby branch stock, prescription upload, checkout, order tracking and reminders. Each pain point in the journey map was turned into a screen-level solution, from noticing the need to receiving the medicine."
@@ -53,6 +54,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-briefcase",
+      image: "https://alqtahmd075-sys.github.io/pharmacy/portfolio-recruitment.svg",
       title: { ar: "E-Recruitment Platform — منصة توظيف إلكترونية", en: "E-Recruitment Platform" },
       description: {
         ar: "مشروع تطوير ويب: تطبيق ويب مبني بـ Django يربط الباحثين عن عمل بالشركات، مع واجهة أمامية باستخدام HTML وCSS وJavaScript.",
@@ -578,5 +580,4 @@ CONFIG.skills = [
   { icon: "fas fa-plus", title: { ar: "مهارات إضافية (من الموقع الأصلي)", en: "Additional Skills (from original site)" },
     items: ["Java / JDBC", "C++ / Logic", "Digital Marketing"] }
 ];
-
 
