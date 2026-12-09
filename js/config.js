@@ -83,7 +83,7 @@ const CONFIG = {
         en: "Full-stack project: a complete luxury car dealership platform in Arabic, with a 12-car catalogue with search and sorting, a detail page per car with gallery, colours and specs, a three-step cart and checkout with four payment methods, order tracking by number, JWT authentication, and an admin dashboard for cars, orders, messages and customers. Vanilla HTML, CSS and JavaScript on the front end, Node.js, Express and SQLite on the back end, fully right-to-left and mobile-friendly."
       },
       tags: ["Node.js", "Express", "SQLite", "REST API", "JWT", "RTL"],
-      link: "https://github.com/alqtahmd075-sys/elkot-automotive-palace"
+      link: "https://elkot-automotive-palace.vercel.app"
     },
     {
       icon: "fas fa-graduation-cap",
