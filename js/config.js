@@ -75,6 +75,17 @@ const CONFIG = {
       link: ""
     },
     {
+      icon: "fas fa-car-side",
+      image: "assets/images/projects/elkot-automotive.svg",
+      title: { ar: "El Kot Automotive Palace — معرض سيارات فاخرة", en: "El Kot Automotive Palace — Luxury Car Dealership" },
+      description: {
+        ar: "مشروع Full-Stack: منصة كاملة لمعرض سيارات فاخرة بالعربي، فيها معرض بـ 12 عربية بفلاتر بحث وترتيب، وصفحة تفاصيل لكل عربية بمعرض صور والألوان والمواصفات، وسلة وشراء بـ 3 خطوات وأربع طرق دفع، وتتبع الطلب برقمه، وتسجيل دخول بـ JWT، ولوحة تحكم للأدمن لإدارة السيارات والطلبات والرسائل والعملاء. الواجهة HTML وCSS وJavaScript من غير أي فريمورك، والباك إند Node.js وExpress وقاعدة بيانات SQLite، ومتوافقة مع الموبايل وبالعربي من اليمين للشمال.",
+        en: "Full-stack project: a complete luxury car dealership platform in Arabic, with a 12-car catalogue with search and sorting, a detail page per car with gallery, colours and specs, a three-step cart and checkout with four payment methods, order tracking by number, JWT authentication, and an admin dashboard for cars, orders, messages and customers. Vanilla HTML, CSS and JavaScript on the front end, Node.js, Express and SQLite on the back end, fully right-to-left and mobile-friendly."
+      },
+      tags: ["Node.js", "Express", "SQLite", "REST API", "JWT", "RTL"],
+      link: "https://github.com/alqtahmd075-sys/elkot-automotive-palace"
+    },
+    {
       icon: "fas fa-graduation-cap",
       title: { ar: "Educational Portal", en: "Educational Portal" },
       description: {
