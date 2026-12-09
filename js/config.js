@@ -49,7 +49,7 @@ const CONFIG = {
         en: "UI/UX course project: a complete UX set for a medicine delivery app: user persona, empathy map, customer journey map and low-fidelity wireframes for search, medicine details with nearby branch stock, prescription upload, checkout, order tracking and reminders. Each pain point in the journey map was turned into a screen-level solution, from noticing the need to receiving the medicine."
       },
       tags: ["UI/UX", "Persona", "Journey Map", "Wireframes"],
-      link: ""
+      link: "https://alqtahmd075-sys.github.io/pharmacy/"
     },
     {
       icon: "fas fa-briefcase",
@@ -59,7 +59,7 @@ const CONFIG = {
         en: "Web development project: a Django web application that connects job seekers with companies, with HTML, CSS and JavaScript on the front end."
       },
       tags: ["Django", "HTML", "CSS", "JavaScript"],
-      link: ""
+      link: "https://alqtahmd075-sys.github.io/recruitment/"
     },
     {
       icon: "fas fa-globe",
