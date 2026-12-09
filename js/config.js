@@ -43,7 +43,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-prescription-bottle-medical",
-      image: "https://alqtahmd075-sys.github.io/pharmacy/portfolio-pharmacy.svg",
+      image: "assets/images/projects/pharmacy-app.svg",
       title: { ar: "ALHADY Pharmacy — تطبيق توصيل الأدوية", en: "ALHADY Pharmacy — Medicine Delivery App" },
       description: {
         ar: "مشروع UI/UX: تصميم تجربة مستخدم كاملة لتطبيق توصيل أدوية، تشمل شخصية المستخدم (Persona)، وخريطة التعاطف (Empathy Map)، وخريطة رحلة العميل، وتصميمات Wireframe منخفضة الدقة للبحث، وتفاصيل الدواء مع توفره في الفروع القريبة، ورفع الروشتة، والدفع، وتتبع الطلب، والتذكيرات. تم تحويل كل نقطة ألم في خريطة الرحلة إلى حل على مستوى الشاشة، من لحظة الاحتياج وحتى استلام الدواء.",
@@ -54,7 +54,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-briefcase",
-      image: "https://alqtahmd075-sys.github.io/pharmacy/portfolio-recruitment.svg",
+      image: "assets/images/projects/recruitment-app.svg",
       title: { ar: "E-Recruitment Platform — منصة توظيف إلكترونية", en: "E-Recruitment Platform" },
       description: {
         ar: "مشروع تطوير ويب: تطبيق ويب مبني بـ Django يربط الباحثين عن عمل بالشركات، مع واجهة أمامية باستخدام HTML وCSS وJavaScript.",
