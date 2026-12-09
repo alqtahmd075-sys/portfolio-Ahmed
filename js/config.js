@@ -64,24 +64,6 @@ const CONFIG = {
       link: "https://alqtahmd075-sys.github.io/recruitment/"
     },
     {
-      title: { ar: "Personal Portfolio Website — موقع بورتفوليو شخصي", en: "Personal Portfolio Website" },
-      description: {
-        ar: "مشروع تطوير ويب: تصميم وبناء موقع بورتفوليو شخصي لعرض مشاريعي في UI/UX وتطوير الويب.",
-        en: "Web development project: designed and built a personal portfolio site to present my UI/UX and web projects."
-      },
-      tags: ["Web", "Portfolio"],
-      link: ""
-    },
-    {
-      title: { ar: "Pharma Car", en: "Pharma Car" },
-      description: {
-        ar: "مشروع يهتم بتسهيل الوصول إلى الأدوية والصيدليات والخدمات المرتبطة بها، بواجهات واضحة وسهلة الاستخدام وتجربة بحث سريعة.",
-        en: "A project focused on making it easy to reach medicines, pharmacies and related services, with clear user-friendly interfaces."
-      },
-      tags: ["Web", "UI/UX", "Pharmacy"],
-      link: ""
-    },
-    {
       icon: "fas fa-chart-pie",
       image: "assets/images/projects/insightiq-dashboard.svg",
       title: { ar: "InsightIQ", en: "InsightIQ" },
