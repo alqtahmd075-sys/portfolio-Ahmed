@@ -32,6 +32,36 @@ const CONFIG = {
   projects: [
     {
       icon: "fas fa-prescription-bottle-medical",
+      title: { ar: "Al-Hady Pharmacies — تطبيق توصيل الأدوية", en: "Al-Hady Pharmacies — Medicine Delivery App" },
+      description: {
+        ar: "مشروع UI/UX: تصميم تجربة مستخدم كاملة لتطبيق توصيل أدوية، تشمل شخصية المستخدم (Persona)، وخريطة التعاطف (Empathy Map)، وخريطة رحلة العميل، وتصميمات Wireframe منخفضة الدقة للبحث، وتفاصيل الدواء مع توفره في الفروع القريبة، ورفع الروشتة، والدفع، وتتبع الطلب، والتذكيرات. تم تحويل كل نقطة ألم في خريطة الرحلة إلى حل على مستوى الشاشة، من لحظة الاحتياج وحتى استلام الدواء.",
+        en: "UI/UX course project: a complete UX set for a medicine delivery app: user persona, empathy map, customer journey map and low-fidelity wireframes for search, medicine details with nearby branch stock, prescription upload, checkout, order tracking and reminders. Each pain point in the journey map was turned into a screen-level solution, from noticing the need to receiving the medicine."
+      },
+      tags: ["UI/UX", "Persona", "Journey Map", "Wireframes"],
+      link: ""
+    },
+    {
+      icon: "fas fa-briefcase",
+      title: { ar: "E-Recruitment Platform — منصة توظيف إلكترونية", en: "E-Recruitment Platform" },
+      description: {
+        ar: "مشروع تطوير ويب: تطبيق ويب مبني بـ Django يربط الباحثين عن عمل بالشركات، مع واجهة أمامية باستخدام HTML وCSS وJavaScript.",
+        en: "Web development project: a Django web application that connects job seekers with companies, with HTML, CSS and JavaScript on the front end."
+      },
+      tags: ["Django", "HTML", "CSS", "JavaScript"],
+      link: ""
+    },
+    {
+      icon: "fas fa-globe",
+      title: { ar: "Personal Portfolio Website — موقع بورتفوليو شخصي", en: "Personal Portfolio Website" },
+      description: {
+        ar: "مشروع تطوير ويب: تصميم وبناء موقع بورتفوليو شخصي لعرض مشاريعي في UI/UX وتطوير الويب.",
+        en: "Web development project: designed and built a personal portfolio site to present my UI/UX and web projects."
+      },
+      tags: ["Web", "Portfolio"],
+      link: ""
+    },
+    {
+      icon: "fas fa-prescription-bottle-medical",
       title: { ar: "Pharma Car", en: "Pharma Car" },
       description: {
         ar: "مشروع يهتم بتسهيل الوصول إلى الأدوية والصيدليات والخدمات المرتبطة بها، بواجهات واضحة وسهلة الاستخدام وتجربة بحث سريعة.",
