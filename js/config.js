@@ -64,7 +64,6 @@ const CONFIG = {
       link: "https://alqtahmd075-sys.github.io/recruitment/"
     },
     {
-      icon: "fas fa-globe",
       title: { ar: "Personal Portfolio Website — موقع بورتفوليو شخصي", en: "Personal Portfolio Website" },
       description: {
         ar: "مشروع تطوير ويب: تصميم وبناء موقع بورتفوليو شخصي لعرض مشاريعي في UI/UX وتطوير الويب.",
@@ -74,7 +73,6 @@ const CONFIG = {
       link: ""
     },
     {
-      icon: "fas fa-prescription-bottle-medical",
       title: { ar: "Pharma Car", en: "Pharma Car" },
       description: {
         ar: "مشروع يهتم بتسهيل الوصول إلى الأدوية والصيدليات والخدمات المرتبطة بها، بواجهات واضحة وسهلة الاستخدام وتجربة بحث سريعة.",
@@ -85,10 +83,11 @@ const CONFIG = {
     },
     {
       icon: "fas fa-chart-pie",
+      image: "assets/images/projects/insightiq-dashboard.svg",
       title: { ar: "InsightIQ", en: "InsightIQ" },
       description: {
-        ar: "مشروع Business Intelligence / تحليل بيانات يركز على تحويل البيانات إلى لوحة معلومات (Dashboard) ورؤى واضحة تدعم اتخاذ القرار.",
-        en: "A BI / Data Analysis project focused on turning data into clear dashboards and insights that support better decisions."
+        ar: "مشروع Business Intelligence / تحليل بيانات بيركز على تحويل البيانات الخام للوحة معلومات واحدة واضحة تدعم اتخاذ القرار. الشغل بيبدأ بتنظيف البيانات وربط الجداول وبناء المقاييس، وبعدها لوحة فيها مؤشرات الأداء الرئيسية (KPI) للإيراد وعدد الطلبات ومتوسط السلة وتنبيهات المخزون، واتجاه الإيراد شهر بشهر، وتوزيع المبيعات على الأقسام، وحركة المخزون لكل فرع، مع فلاتر تفاعلية تخلي صاحب القرار يوصل للسبب ورا أي رقم في ثواني بدل تقارير ورقية.",
+        en: "A business intelligence and data analysis project that turns raw data into one clear dashboard built for decisions. The work starts with cleaning and modelling the data and defining the measures, then a dashboard with KPI cards for revenue, orders, average basket and stock alerts, a month-by-month revenue trend, a sales split by category, stock movement per branch, and interactive filters that let a decision maker see the reason behind any number in seconds instead of reading static reports."
       },
       tags: ["Data Analysis", "Power BI", "Dashboards"],
       link: ""
