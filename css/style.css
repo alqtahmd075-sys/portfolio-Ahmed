@@ -31,7 +31,7 @@
   --card-border:var(--line);
   --tag-bg:var(--surface-2);
   --nav-bg:rgba(7,8,12,.82);
-  --mobile-nav-bg:rgba(8,10,15,.98);
+  --mobile-nav-bg:#080a0f;
   --hero-cta-bg:transparent;
   --scrollbar-track:#07080c;
   --scrollbar-thumb:#262d3b;
@@ -110,7 +110,7 @@
   --surface-color:rgba(16,24,40,.04);
   --tag-bg:#f3f5f9;
   --nav-bg:rgba(247,248,251,.86);
-  --mobile-nav-bg:rgba(255,255,255,.99);
+  --mobile-nav-bg:#ffffff;
   --scrollbar-track:#f7f8fb;
   --scrollbar-thumb:#c8d0dd;
   --modal-bg:rgba(15,23,42,.72);
@@ -732,8 +732,8 @@ footer p{color:inherit}
     padding:var(--sp-2) 0;
     transform:translateY(-115%);
     transition:transform var(--dur-3) var(--ease-out);
-    z-index:-1;
-    backdrop-filter:blur(18px);
+    z-index:1;
+    box-shadow:0 24px 40px -30px rgba(0,0,0,.85);
     max-height:calc(100svh - var(--nav-h));
     overflow-y:auto;
   }
