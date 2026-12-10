@@ -31,6 +31,17 @@ const CONFIG = {
   /* ---------- المشاريع ---------- */
   projects: [
     {
+      icon: "fas fa-book-open",
+      image: "assets/images/projects/moqarrarati-app.svg",
+      title: { ar: "مقرراتي الدراسية — منصة مقررات الجامعة", en: "Moqarrarati — University Courses Platform" },
+      description: {
+        ar: "مشروع Full-Stack: منصة مقرراتي الدراسية اللي بستعملها في الكلية، فيها 5 مقررات و9 دكاترة و106 ملف ومحتوى — PDF وعروض تقديمية وتسجيلات صوتية وفيديوهات وروابط لصفحات المقررات على بوابة الجامعة. كل مقرر له صفحة فيها الوصف والدكاترة وعدد المسجلين، وقايمة محتوى بتنزّل منها الملفات، وزرار ملخص بيطلع أهم الجمل والعناوين من نص الملف نفسه، واختبارات بتوقيت ونتيجة وعدد محاولات محدد، وخطة مذاكرة بمواعيد، وصفحة نتائجي اللي بتتسجل تلقائي. الدخول بكود الطالب وكلمة السر، وفيه لوحة تحكم للمشرف تدير المقررات والدكاترة والاختبارات والطلاب والإعلانات، والواجهة عربي من اليمين للشمال ومتوافقة مع الموبايل.",
+        en: "Full-stack project: the course platform I actually use for my college semester, with 5 courses, 9 professors and 106 items of content — PDFs, slide decks, audio recordings, videos and links to each course's page on the university portal. Every course has its own page with the description, the professors and the enrolment count, a content list you can download from, a summary button that pulls the key sentences and headings out of the file's own text, timed quizzes with a pass mark and a capped number of attempts, a study plan with scheduled sessions, and a results page that logs every attempt. Students sign in with their university code and a password, and an admin panel manages courses, professors, quizzes, students and announcements. Fully right-to-left Arabic and mobile-friendly."
+      },
+      tags: ["Node.js", "Express", "SQLite", "REST API", "PDF Summaries", "RTL"],
+      link: "https://moqarrarati-five.vercel.app"
+    },
+    {
       icon: "fas fa-utensils",
       image: "assets/images/projects/stars-restaurant.svg",
       title: { ar: "مطعم النجوم — موقع مأكولات بحرية", en: "Stars Restaurant — Seafood Restaurant Website" },
@@ -573,5 +584,4 @@ CONFIG.skills = [
   { icon: "fas fa-plus", title: { ar: "مهارات إضافية (من الموقع الأصلي)", en: "Additional Skills (from original site)" },
     items: ["Java / JDBC", "C++ / Logic", "Digital Marketing"] }
 ];
-
 
