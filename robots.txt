@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alqtahmd075-sys.github.io/portfolio-Ahmed/sitemap.xml
