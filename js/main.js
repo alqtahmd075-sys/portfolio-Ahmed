@@ -409,41 +409,6 @@ function lbZoomReset(){ lbZoomLevel = 1; lbApplyZoom(); }
 
 /* ---------- CV Viewer ---------- */
 let cvZoomLevel = 1;
-/* يتحقق أن ملف الـCV موجود فعلاً قبل فتح الـViewer — يمنع ERR_FILE_NOT_FOUND */
-function checkCvExists(url){
-  /* fetch محجوب على file:// — نحمّل الملف مباشرة بدل عرض رسالة خطأ */
-  if (location.protocol === 'file:') return Promise.resolve(true);
-  return fetch(url, { method: 'HEAD' })
-    .then(r => r.ok)
-    .catch(() => false);
-}
-function showCvFallback(){
-  /* رسائل الخطأ أُزيلت — يعرض المودال زر القالب فقط */
-  $('#cv-stage').innerHTML = `
-    <div class="cv-fallback">
-      <a class="btn btn-primary" href="assets/cv/Ahmed-Elkot-CV-template.html" target="_blank" rel="noopener noreferrer">
-        <i class="fas fa-wand-magic-sparkles"></i> ${esc(t('cv_template_btn'))}
-      </a>
-    </div>`;
-}
-function openCvViewer(){
-  $('#cv-modal').classList.add('open');
-  document.body.classList.add('no-scroll');
-  const frame = $('#cv-frame'), stage = $('#cv-stage');
-  const fileUrl = encodeURI(CONFIG.cv.file);   // مسار نسبي — لا Absolute paths
-  checkCvExists(fileUrl).then(ok => {
-    if (ok) {
-      stage.innerHTML = '';
-      stage.appendChild(frame);
-      frame.style.display = '';
-      if (!frame.getAttribute('src')) frame.src = 'https://mozilla.github.io/pdf.js/web/viewer.html?file=' + encodeURIComponent(new URL(fileUrl, location.href).href);
-    } else {
-      frame.style.display = 'none';
-      frame.removeAttribute('src');
-      showCvFallback();
-    }
-  });
-}
 function closeCvViewer(){ $('#cv-modal').classList.remove('open'); document.body.classList.remove('no-scroll'); }
 function cvZoom(delta){ cvZoomLevel = Math.max(0.5, Math.min(2.5, cvZoomLevel + delta)); $('#cv-frame').style.transform = 'scale(' + cvZoomLevel + ')'; }
 function cvZoomReset(){ cvZoomLevel = 1; $('#cv-frame').style.transform = 'scale(1)'; }
@@ -653,6 +618,5 @@ document.addEventListener('DOMContentLoaded', () => {
   const dl = $('#cv-download');
   if (dl) { dl.href = CONFIG.cv.file; dl.setAttribute('download', CONFIG.cv.downloadName); }
 });
-
 
 
