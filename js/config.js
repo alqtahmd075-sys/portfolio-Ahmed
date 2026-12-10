@@ -87,13 +87,13 @@ const CONFIG = {
     },
     {
       icon: "fas fa-graduation-cap",
-      title: { ar: "Educational Portal", en: "Educational Portal" },
+      title: { ar: "بنك الوقت والمهارات", en: "Time & Skills Bank" },
       description: {
-        ar: "فكرة مشروع تخرج: منصة تعليمية رقمية تجمع الدورات والمحتوى التعليمي مع متابعة تقدم الطلاب وتقارير للدعم الأكاديمي.",
-        en: "Graduation project idea: a digital educational portal with courses, student progress tracking and academic reports."
+        ar: "مشروع تخرج: منصة تبادل مهارات بين طلاب الجامعة، ساعة تعليم = ساعة تعلّم بدون أي مقابل مادي. الطالب بيعلّم مهارة عشان يكسب ساعات، ويصرفها في تعلّم مهارة تانية. فيها مطابقة بين المعلّم والمتعلّم على أساس المهارات والمواعيد والتقييم، ومحفظة ساعات، وحجز جلسات، ومحادثة، وتقييمات، ولوحة إدارة. تسع شاشات وتسع جداول بيانات، عربي بالكامل و RTL وموبايل أولًا، مبنية بـ Node.js و Express على قاعدة بيانات SQLite مستضافة على Turso.",
+        en: "Graduation project: a skill-swap platform for university students where one hour taught earns one hour learned, with no money involved. Matching by skills, availability and rating, an hours wallet, session booking, chat, reviews and an admin panel. Nine screens and nine tables, fully Arabic RTL and mobile-first, built with Node.js and Express on a SQLite database hosted on Turso."
       },
-      tags: ["Graduation Project", "E-Learning", "Web"],
-      link: ""
+      tags: ["Graduation Project", "Node.js", "Express", "Turso", "RTL", "Matching"],
+      link: "https://timebank-phi-sepia.vercel.app"
     }
   ]
 };
@@ -572,4 +572,5 @@ CONFIG.skills = [
   { icon: "fas fa-plus", title: { ar: "مهارات إضافية (من الموقع الأصلي)", en: "Additional Skills (from original site)" },
     items: ["Java / JDBC", "C++ / Logic", "Digital Marketing"] }
 ];
+
 
