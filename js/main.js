@@ -142,7 +142,17 @@ function applyLanguage(lang){
   applyTheme(currentTheme, false);
   renderAll();
 }
-$('#lang-toggle').addEventListener('click', () => applyLanguage(currentLang === 'ar' ? 'en' : 'ar'));
+const langBtn = $('#lang-toggle');
+if (langBtn) {
+  langBtn.addEventListener('click', () => {
+    const next = currentLang === 'ar' ? 'en' : 'ar';
+    if (document.startViewTransition && !REDUCED) {
+      document.startViewTransition(() => { applyLanguage(next); });
+    } else {
+      applyLanguage(next);
+    }
+  });
+}
 
 /* ---------- Theme (Dark / Light) ---------- */
 let currentTheme = 'dark';
@@ -211,8 +221,8 @@ function typeLoop(){
 function renderSkills(){
   const wrap = $('#skills-cats');
   if (!wrap) return;
-  wrap.innerHTML = CONFIG.skills.map(cat => `
-    <div class="glass-card skill-cat reveal">
+  wrap.innerHTML = CONFIG.skills.map((cat, i) => `
+    <div class="glass-card skill-cat reveal" style="--i:${i}">
       <h3><i class="${cat.icon}"></i> ${esc(tf(cat.title))}</h3>
       <div class="skill-tags">${cat.items.map(s => `<span class="skill-tag">${esc(s)}</span>`).join('')}</div>
     </div>`).join('');
@@ -222,7 +232,7 @@ function renderSkills(){
 function renderProjects(){
   const wrap = $('#projects-grid');
   if (!wrap) return;
-  wrap.innerHTML = CONFIG.projects.map(p => {
+  wrap.innerHTML = CONFIG.projects.map((p, i) => {
     const thumb = p.image
       ? `<img class="project-thumb" src="${esc(p.image)}" alt="${esc(tf(p.title))}" loading="lazy" decoding="async">`
       : '';
@@ -230,7 +240,7 @@ function renderProjects(){
       ? `<a class="project-thumb-link" href="${esc(p.link)}" target="_blank" rel="noopener">${thumb}</a>`
       : `<span class="project-thumb-link">${thumb}</span>`);
     return `
-    <div class="glass-card project-card reveal">
+    <div class="glass-card project-card reveal" style="--i:${i}">
       ${thumbBlock}
       ${p.icon ? `<i class="${p.icon} project-icon"></i>` : ''}
       <h3>${esc(tf(p.title))}</h3>
@@ -251,7 +261,7 @@ function renderCerts(){
       ? `<a class="btn btn-primary" href="${link}" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> ${esc(t('view_certificate'))}</a>`
       : `<button class="btn btn-primary" onclick="openCertModal(${i})"><i class="fas fa-up-right-from-square"></i> ${esc(t('view_certificate'))}</button>`;
     return `
-    <div class="glass-card cert-card reveal">
+    <div class="glass-card cert-card reveal" style="--i:${i}">
       <div class="cert-img-container">
         <img src="${c.image ? esc(c.image) : makePlaceholder(tf(c.title))}" alt="${esc(tf(c.title))}" loading="lazy"
              onerror="imgFallback(this)"
@@ -308,7 +318,7 @@ function renderGallery(){
     `<button class="filter-btn ${c.id === activeFilter ? 'active' : ''}" data-filter="${c.id}">${esc(tf(c.label))}</button>`).join('');
   const items = activeFilter === 'all' ? CONFIG.gallery.items : CONFIG.gallery.items.filter(it => it.category === activeFilter);
   gWrap.innerHTML = items.map((it, i) => `
-    <figure class="gallery-item" data-index="${CONFIG.gallery.items.indexOf(it)}" tabindex="0" role="button" aria-label="${esc(tf(it.title))}">
+    <figure class="gallery-item reveal" style="--i:${i}" data-index="${CONFIG.gallery.items.indexOf(it)}" tabindex="0" role="button" aria-label="${esc(tf(it.title))}">
       <img src="${it.image ? esc(it.image) : makePlaceholder(tf(it.title))}" alt="${esc(tf(it.title))}" loading="lazy"
            onerror="imgFallback(this)">
       <figcaption class="g-overlay"><h4>${esc(tf(it.title))}</h4><p>${esc(tf(it.description))}</p></figcaption>
@@ -318,6 +328,8 @@ function renderGallery(){
     el.addEventListener('click', () => openGalleryLightbox(parseInt(el.dataset.index, 10)));
     el.addEventListener('keydown', e => { if (e.key === 'Enter') openGalleryLightbox(parseInt(el.dataset.index, 10)); });
   });
+  // new nodes after a filter change need observing again
+  requestAnimationFrame(initReveal);
 }
 
 /* ---------- Lightbox (صورة البروفايل + الشهادات + المعرض) ---------- */
@@ -500,6 +512,16 @@ function initScrollSpy(){
   }));
 }
 
+/* ---------- Navbar: hairline + shadow once the page moves ---------- */
+(function initNavState(){
+  const nav = $('#navbar');
+  if (!nav) return;
+  let raf = null;
+  const update = () => { nav.classList.toggle('scrolled', window.scrollY > 6); raf = null; };
+  window.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+  update();
+})();
+
 /* ---------- Render all ---------- */
 function renderAll(){
   renderSkills(); renderProjects(); renderCerts(); renderGallery();
@@ -653,6 +675,5 @@ document.addEventListener('DOMContentLoaded', () => {
   const dl = $('#cv-download');
   if (dl) { dl.href = CONFIG.cv.file; dl.setAttribute('download', CONFIG.cv.downloadName); }
 });
-
 
 
