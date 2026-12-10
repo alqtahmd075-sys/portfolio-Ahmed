@@ -83,7 +83,7 @@ const CONFIG = {
         en: "A business intelligence and data analysis project that turns raw data into one clear dashboard built for decisions. The work starts with cleaning and modelling the data and defining the measures, then a dashboard with KPI cards for revenue, orders, average basket and stock alerts, a month-by-month revenue trend, a sales split by category, stock movement per branch, and interactive filters that let a decision maker see the reason behind any number in seconds instead of reading static reports."
       },
       tags: ["Data Analysis", "Power BI", "Dashboards"],
-      link: ""
+      link: "https://insightiq-seven.vercel.app"
     },
     {
       icon: "fas fa-car-side",
@@ -584,4 +584,3 @@ CONFIG.skills = [
   { icon: "fas fa-plus", title: { ar: "مهارات إضافية (من الموقع الأصلي)", en: "Additional Skills (from original site)" },
     items: ["Java / JDBC", "C++ / Logic", "Digital Marketing"] }
 ];
-
