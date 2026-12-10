@@ -50,7 +50,7 @@ const CONFIG = {
         en: "A full web app for ALHADY Pharmacy in Arabic, right-to-left and built mobile-first: a real catalogue of 84 products with their own photos and EGP prices across 7 departments, plus search, a working cart and checkout through to order confirmation and tracking, prescription upload, Google sign-in, and an admin dashboard for orders, products, stock and prescriptions. Vanilla HTML, CSS and JavaScript on the front end, with an Express REST API behind it."
       },
       tags: ["JavaScript", "Express", "REST API", "RTL", "Cart & Checkout", "Admin Dashboard"],
-      link: "https://alqtahmd075-sys.github.io/pharmacy/"
+      link: "https://alhady-pharmacy.vercel.app"
     },
     {
       icon: "fas fa-briefcase",
