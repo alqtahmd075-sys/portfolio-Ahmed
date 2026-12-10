@@ -32,7 +32,7 @@ const CONFIG = {
   projects: [
     {
       icon: "fas fa-book-open",
-      image: "assets/images/projects/moqarrarati-app.svg",
+      image: "assets/images/projects/moqarrarati-shot.svg",
       title: { ar: "مقرراتي الدراسية — منصة مقررات الجامعة", en: "Moqarrarati — University Courses Platform" },
       description: {
         ar: "مشروع Full-Stack: منصة مقرراتي الدراسية اللي بستعملها في الكلية، فيها 5 مقررات و9 دكاترة و106 ملف ومحتوى — PDF وعروض تقديمية وتسجيلات صوتية وفيديوهات وروابط لصفحات المقررات على بوابة الجامعة. كل مقرر له صفحة فيها الوصف والدكاترة وعدد المسجلين، وقايمة محتوى بتنزّل منها الملفات، وزرار ملخص بيطلع أهم الجمل والعناوين من نص الملف نفسه، واختبارات بتوقيت ونتيجة وعدد محاولات محدد، وخطة مذاكرة بمواعيد، وصفحة نتائجي اللي بتتسجل تلقائي. الدخول بكود الطالب وكلمة السر، وفيه لوحة تحكم للمشرف تدير المقررات والدكاترة والاختبارات والطلاب والإعلانات، والواجهة عربي من اليمين للشمال ومتوافقة مع الموبايل.",
@@ -43,7 +43,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-utensils",
-      image: "assets/images/projects/stars-restaurant.svg",
+      image: "assets/images/projects/stars-restaurant-shot.svg",
       title: { ar: "مطعم النجوم — موقع مأكولات بحرية", en: "Stars Restaurant — Seafood Restaurant Website" },
       description: {
         ar: "مشروع تطوير ويب: موقع كامل لمطعم مأكولات بحرية من عشر صفحات، فيه المنيو وصواني العزومات والعروض ومعرض الصور وحجز الطاولات والطلب مع تتبع الطلب والأسئلة الشائعة والتواصل، ولوحة تحكم، وسلة مشتريات بعدّاد في شريط التنقل. الواجهة عربية من اليمين للشمال ومتوافقة مع الموبايل، وبيانات الأطباق والعروض والتقييمات مجمّعة في ملف إعدادات واحد يسهّل التعديل.",
@@ -54,7 +54,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-prescription-bottle-medical",
-      image: "assets/images/projects/pharmacy-app.svg",
+      image: "assets/images/projects/pharmacy-shot.svg",
       title: { ar: "ALHADY Pharmacy — تطبيق توصيل الأدوية", en: "ALHADY Pharmacy — Medicine Delivery App" },
       description: {
         ar: "تطبيق ويب كامل لصيدلية الهادي بالعربي من اليمين للشمال ومصمم للموبايل أولًا: كتالوج فيه 84 منتج بصور حقيقية وأسعارهم بالجنيه على 7 أقسام، مع بحث وسلة وشراء لحد تأكيد الطلب ورقم طلب وتتبعه، ورفع روشتة، ودخول بحساب Google، ولوحة إدارة للطلبات والمنتجات والمخزون والروشتات. الواجهة HTML وCSS وJavaScript من غير أي فريمورك، والباك إند Express بواجهة REST API.",
@@ -65,7 +65,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-briefcase",
-      image: "assets/images/projects/recruitment-app.svg",
+      image: "assets/images/projects/recruitment-shot.svg",
       title: { ar: "E-Recruitment Platform — منصة توظيف إلكترونية", en: "E-Recruitment Platform" },
       description: {
         ar: "مشروع تطوير ويب: تطبيق ويب مبني بـ Django يربط الباحثين عن عمل بالشركات، مع واجهة أمامية باستخدام HTML وCSS وJavaScript.",
@@ -76,7 +76,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-chart-pie",
-      image: "assets/images/projects/insightiq-dashboard.svg",
+      image: "assets/images/projects/insightiq-shot.svg",
       title: { ar: "InsightIQ", en: "InsightIQ" },
       description: {
         ar: "مشروع Business Intelligence / تحليل بيانات بيركز على تحويل البيانات الخام للوحة معلومات واحدة واضحة تدعم اتخاذ القرار. الشغل بيبدأ بتنظيف البيانات وربط الجداول وبناء المقاييس، وبعدها لوحة فيها مؤشرات الأداء الرئيسية (KPI) للإيراد وعدد الطلبات ومتوسط السلة وتنبيهات المخزون، واتجاه الإيراد شهر بشهر، وتوزيع المبيعات على الأقسام، وحركة المخزون لكل فرع، مع فلاتر تفاعلية تخلي صاحب القرار يوصل للسبب ورا أي رقم في ثواني بدل تقارير ورقية.",
@@ -87,7 +87,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-car-side",
-      image: "assets/images/projects/elkot-automotive.svg",
+      image: "assets/images/projects/elkot-automotive-shot.svg",
       title: { ar: "El Kot Automotive Palace — معرض سيارات فاخرة", en: "El Kot Automotive Palace — Luxury Car Dealership" },
       description: {
         ar: "مشروع Full-Stack: منصة كاملة لمعرض سيارات فاخرة بالعربي، فيها معرض بـ 12 عربية بفلاتر بحث وترتيب، وصفحة تفاصيل لكل عربية بمعرض صور والألوان والمواصفات، وسلة وشراء بـ 3 خطوات وأربع طرق دفع، وتتبع الطلب برقمه، وتسجيل دخول بـ JWT، ولوحة تحكم للأدمن لإدارة السيارات والطلبات والرسائل والعملاء. الواجهة HTML وCSS وJavaScript من غير أي فريمورك، والباك إند Node.js وExpress وقاعدة بيانات SQLite، ومتوافقة مع الموبايل وبالعربي من اليمين للشمال.",
@@ -98,7 +98,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-graduation-cap",
-      image: "assets/images/projects/timebank-app.svg",
+      image: "assets/images/projects/timebank-shot.svg",
       title: { ar: "بنك الوقت والمهارات", en: "Time & Skills Bank" },
       description: {
         ar: "مشروع تخرج: منصة تبادل مهارات بين طلاب الجامعة، ساعة تعليم = ساعة تعلّم بدون أي مقابل مادي. الطالب بيعلّم مهارة عشان يكسب ساعات، ويصرفها في تعلّم مهارة تانية. فيها مطابقة بين المعلّم والمتعلّم على أساس المهارات والمواعيد والتقييم، ومحفظة ساعات، وحجز جلسات، ومحادثة، وتقييمات، ولوحة إدارة. تسع شاشات وتسع جداول بيانات، عربي بالكامل و RTL وموبايل أولًا، مبنية بـ Node.js و Express على قاعدة بيانات SQLite مستضافة على Turso.",
