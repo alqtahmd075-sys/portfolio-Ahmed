@@ -46,10 +46,10 @@ const CONFIG = {
       image: "assets/images/projects/pharmacy-app.svg",
       title: { ar: "ALHADY Pharmacy — تطبيق توصيل الأدوية", en: "ALHADY Pharmacy — Medicine Delivery App" },
       description: {
-        ar: "مشروع UI/UX: تصميم تجربة مستخدم كاملة لتطبيق توصيل أدوية، تشمل شخصية المستخدم (Persona)، وخريطة التعاطف (Empathy Map)، وخريطة رحلة العميل، وتصميمات Wireframe منخفضة الدقة للبحث، وتفاصيل الدواء مع توفره في الفروع القريبة، ورفع الروشتة، والدفع، وتتبع الطلب، والتذكيرات. تم تحويل كل نقطة ألم في خريطة الرحلة إلى حل على مستوى الشاشة، من لحظة الاحتياج وحتى استلام الدواء.",
-        en: "UI/UX course project: a complete UX set for a medicine delivery app: user persona, empathy map, customer journey map and low-fidelity wireframes for search, medicine details with nearby branch stock, prescription upload, checkout, order tracking and reminders. Each pain point in the journey map was turned into a screen-level solution, from noticing the need to receiving the medicine."
+        ar: "تطبيق ويب كامل لصيدلية الهادي بالعربي من اليمين للشمال ومصمم للموبايل أولًا: كتالوج فيه 84 منتج بصور حقيقية وأسعارهم بالجنيه على 7 أقسام، مع بحث وسلة وشراء لحد تأكيد الطلب ورقم طلب وتتبعه، ورفع روشتة، ودخول بحساب Google، ولوحة إدارة للطلبات والمنتجات والمخزون والروشتات. الواجهة HTML وCSS وJavaScript من غير أي فريمورك، والباك إند Express بواجهة REST API.",
+        en: "A full web app for ALHADY Pharmacy in Arabic, right-to-left and built mobile-first: a real catalogue of 84 products with their own photos and EGP prices across 7 departments, plus search, a working cart and checkout through to order confirmation and tracking, prescription upload, Google sign-in, and an admin dashboard for orders, products, stock and prescriptions. Vanilla HTML, CSS and JavaScript on the front end, with an Express REST API behind it."
       },
-      tags: ["UI/UX", "Persona", "Journey Map", "Wireframes"],
+      tags: ["JavaScript", "Express", "REST API", "RTL", "Cart & Checkout", "Admin Dashboard"],
       link: "https://alqtahmd075-sys.github.io/pharmacy/"
     },
     {
