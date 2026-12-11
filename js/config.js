@@ -50,7 +50,7 @@ const CONFIG = {
         en: "Web development project: a ten-page seafood restaurant site with menu, party trays, offers, photo gallery, table reservations, online ordering with order tracking, FAQ, contact and an admin dashboard, plus a shopping cart with a badge in the navbar. Fully right-to-left Arabic and mobile-friendly, with the dishes, offers and reviews kept in one config file so the content is easy to update."
       },
       tags: ["HTML", "CSS", "JavaScript", "RTL", "Cart & Orders", "Dashboard"],
-      link: "https://alqtahmd075-sys.github.io/food/index.html"
+      link: "https://stars-restaurant.vercel.app"
     },
     {
       icon: "fas fa-prescription-bottle-medical",
