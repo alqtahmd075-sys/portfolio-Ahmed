@@ -65,14 +65,14 @@ const CONFIG = {
     },
     {
       icon: "fas fa-briefcase",
-      image: "assets/images/projects/recruitment-shot.svg",
-      title: { ar: "E-Recruitment Platform — منصة توظيف إلكترونية", en: "E-Recruitment Platform" },
+      image: "assets/images/projects/waziftak-shot.svg",
+      title: { ar: "وظفتك — منصة توظيف مصرية", en: "WAZIFTAK — Egyptian Recruitment Platform" },
       description: {
-        ar: "مشروع تطوير ويب: تطبيق ويب مبني بـ Django يربط الباحثين عن عمل بالشركات، مع واجهة أمامية باستخدام HTML وCSS وJavaScript.",
-        en: "Web development project: a Django web application that connects job seekers with companies, with HTML, CSS and JavaScript on the front end."
+        ar: "منصة توظيف مصرية: الوظائف المتاحة والشركات المسجلة، والتقديم على الوظيفة من الموقع، مع حساب للمستخدم. الواجهة عربي مع تبديل للإنجليزي.",
+        en: "An Egyptian recruitment platform: available jobs and registered companies, applications from the site, and a user account. Arabic interface with an English toggle."
       },
-      tags: ["Django", "HTML", "CSS", "JavaScript"],
-      link: "https://alqtahmd075-sys.github.io/recruitment/"
+      tags: ["HTML", "CSS", "JavaScript", "REST API", "RTL"],
+      link: "https://waziftak.vercel.app"
     },
     {
       icon: "fas fa-chart-pie",
@@ -106,6 +106,17 @@ const CONFIG = {
       },
       tags: ["Graduation Project", "Node.js", "Express", "Turso", "RTL", "Matching"],
       link: "https://timebank-phi-sepia.vercel.app"
+    },
+    {
+      icon: "fas fa-paw",
+      image: "assets/images/projects/vetcare-shot.svg",
+      title: { ar: "ڤيت كير — عيادة بيطرية وصيدلية حيوانات", en: "Vet Care — Veterinary Clinic & Pet Pharmacy" },
+      description: {
+        ar: "تطبيق عيادة بيطرية: متجر منتجات للحيوانات الأليفة، وملف لكل حيوان بيتابع تطعيماته ومواعيده، وحجز مواعيد العيادة. الواجهة عربي من اليمين للشمال ومتوافقة مع الموبايل.",
+        en: "Vet clinic app: a pet products store, a file for each animal that keeps its vaccines and appointments, and clinic booking. Arabic right-to-left and mobile-friendly."
+      },
+      tags: ["HTML", "CSS", "JavaScript", "RTL", "Pet Profiles", "Booking"],
+      link: "https://vetcare-lake.vercel.app"
     }
   ]
 };
