@@ -327,7 +327,9 @@ function showLb(){
   const img = $('#lightbox-img');
   const item = lbList[lbIndex];
   img.removeAttribute('data-fbk');
-  img.src = item.src;
+  /* لا توجّه الصورة إلى رابط الصفحة نفسها لو المصدر فاضي */
+  const src = (item && item.src) ? item.src : PLACEHOLDER_IMG;
+  img.src = (src === location.href) ? PLACEHOLDER_IMG : src;
   img.style.transform = 'scale(1)';
   lbZoomLevel = 1;
   $('#lb-title').textContent = item.title || '';
@@ -345,6 +347,9 @@ function openLightbox(src, title, desc){
 }
 function openProfileLightbox(){
   const img = $('#profile-img');
+  /* مفيش صورة حقيقية؟ منفتحش النافذة بدل ما نطلب الصفحة نفسها كصورة */
+  const src = img ? img.getAttribute('src') : '';
+  if (!src || !src.trim()) return;
   openLightbox(img.src, t('profile_photo_title'), '');
 }
 function openCertImage(i){
@@ -618,5 +623,4 @@ document.addEventListener('DOMContentLoaded', () => {
   const dl = $('#cv-download');
   if (dl) { dl.href = CONFIG.cv.file; dl.setAttribute('download', CONFIG.cv.downloadName); }
 });
-
 
