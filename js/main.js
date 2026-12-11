@@ -311,7 +311,7 @@ function renderGallery(){
     <figure class="gallery-item" data-index="${CONFIG.gallery.items.indexOf(it)}" tabindex="0" role="button" aria-label="${esc(tf(it.title))}">
       <img src="${it.image ? esc(it.image) : makePlaceholder(tf(it.title))}" alt="${esc(tf(it.title))}" loading="lazy"
            onerror="imgFallback(this)">
-      <figcaption class="g-overlay"><h4>${esc(tf(it.title))}</h4><p>${esc(tf(it.description))}</p></figcaption>
+      <figcaption class="g-overlay"><h3>${esc(tf(it.title))}</h3><p>${esc(tf(it.description))}</p></figcaption>
     </figure>`).join('');
   $$('.filter-btn', fWrap).forEach(b => b.addEventListener('click', () => { activeFilter = b.dataset.filter; renderGallery(); }));
   $$('.gallery-item', gWrap).forEach(el => {
@@ -623,3 +623,4 @@ document.addEventListener('DOMContentLoaded', () => {
   const dl = $('#cv-download');
   if (dl) { dl.href = CONFIG.cv.file; dl.setAttribute('download', CONFIG.cv.downloadName); }
 });
+

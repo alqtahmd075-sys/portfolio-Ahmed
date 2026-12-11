@@ -46,7 +46,7 @@
     '.gh-live-wrap{padding:0 6% 1rem;max-width:1400px;margin:0 auto}' +
     '.gh-live{display:flex;flex-direction:column;gap:1.15rem;padding:1.5rem 1.7rem}' +
     '.gh-live-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap}' +
-    '.gh-live-head h3{font-size:1.1rem;font-weight:700;margin-bottom:.25rem}' +
+    '.gh-live-head h2{font-size:1.1rem;font-weight:700;margin-bottom:.25rem}' +
     '.gh-live-head p{font-size:.9rem;color:var(--text-muted);margin:0}' +
     '.gh-live-link{display:inline-flex;align-items:center;gap:.5rem;font-size:.86rem;font-weight:600;color:var(--accent-soft);border:1px solid var(--card-border);border-radius:50px;padding:.45rem 1rem;transition:border-color .25s ease,color .25s ease,box-shadow .25s ease;white-space:nowrap}' +
     '.gh-live-link:hover{border-color:var(--accent-color);color:var(--accent-color);box-shadow:0 0 14px rgba(59,130,246,.22)}' +
@@ -145,7 +145,7 @@
     host.innerHTML =
       '<div class="gh-live glass-card">' +
         '<div class="gh-live-head">' +
-          '<div><h3 data-gh="title"></h3><p data-gh="sub"></p></div>' +
+          '<div><h2 data-gh="title"></h2><p data-gh="sub"></p></div>' +
           '<a class="gh-live-link" href="https://github.com/' + USER + '" target="_blank" rel="noopener noreferrer">' +
             '<i class="fab fa-github" aria-hidden="true"></i> <span data-gh="open"></span></a>' +
         '</div>' +
