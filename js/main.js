@@ -623,4 +623,3 @@ document.addEventListener('DOMContentLoaded', () => {
   const dl = $('#cv-download');
   if (dl) { dl.href = CONFIG.cv.file; dl.setAttribute('download', CONFIG.cv.downloadName); }
 });
-
