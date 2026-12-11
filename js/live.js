@@ -50,7 +50,7 @@
     '.gh-live-head p{font-size:.9rem;color:var(--text-muted);margin:0}' +
     '.gh-live-link{display:inline-flex;align-items:center;gap:.5rem;font-size:.86rem;font-weight:600;color:var(--accent-soft);border:1px solid var(--card-border);border-radius:50px;padding:.45rem 1rem;transition:border-color .25s ease,color .25s ease,box-shadow .25s ease;white-space:nowrap}' +
     '.gh-live-link:hover{border-color:var(--accent-color);color:var(--accent-color);box-shadow:0 0 14px rgba(59,130,246,.22)}' +
-    '.gh-live-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}' +
+    '.gh-live-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.9rem}' +
     '.gh-live-stat{display:flex;flex-direction:column;gap:.15rem;padding:.85rem 1rem;border-radius:14px;background:var(--tag-bg);border:1px solid var(--card-border)}' +
     '.gh-live-stat b{font-size:1.5rem;font-weight:800;color:var(--text-color);line-height:1.25;font-variant-numeric:tabular-nums}' +
     '.gh-live-stat span{font-size:.8rem;color:var(--text-muted)}' +
@@ -160,20 +160,30 @@
     return host;
   }
 
+  /* الرقم اللي قيمته صفر مش بيتعرض: مربع فاضي بـ0 بيوحي إن الحساب مهجور */
+  function stat(box, key, label, value, isCount) {
+    var b = box.querySelector('[data-gh="' + key + '"]');
+    if (!b) return;
+    var tile = b.parentNode;
+    if (isCount && !(Number(value) > 0)) {
+      if (tile && tile.parentNode) tile.parentNode.removeChild(tile);
+      return;
+    }
+    b.textContent = isCount ? num(value) : value;
+    var lab = box.querySelector('[data-gh="' + key + '-label"]');
+    if (lab) lab.textContent = label;
+  }
+
   function paint(data) {
     var box = mount();
     if (!box) return;
     box.querySelector('[data-gh="title"]').textContent = t('title');
     box.querySelector('[data-gh="sub"]').textContent = t('sub');
     box.querySelector('[data-gh="open"]').textContent = t('open');
-    box.querySelector('[data-gh="repos-label"]').textContent = t('repos');
-    box.querySelector('[data-gh="stars-label"]').textContent = t('stars');
-    box.querySelector('[data-gh="followers-label"]').textContent = t('followers');
-    box.querySelector('[data-gh="last-label"]').textContent = t('last');
-    box.querySelector('[data-gh="repos"]').textContent = num(data.repos);
-    box.querySelector('[data-gh="stars"]').textContent = num(data.stars);
-    box.querySelector('[data-gh="followers"]').textContent = num(data.followers);
-    box.querySelector('[data-gh="last"]').textContent = ago(data.pushed);
+    stat(box, 'repos', t('repos'), data.repos, true);
+    stat(box, 'stars', t('stars'), data.stars, true);
+    stat(box, 'followers', t('followers'), data.followers, true);
+    stat(box, 'last', t('last'), ago(data.pushed), false);
   }
 
   function loading() {
