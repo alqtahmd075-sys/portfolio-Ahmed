@@ -230,7 +230,7 @@ function renderProjects(){
       ? `<a class="project-thumb-link" href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="${esc(tf(p.title))}">${thumb}</a>`
       : `<span class="project-thumb-link">${thumb}</span>`);
     return `
-    <article class="glass-card project-card reveal">
+    <article class="glass-card project-card reveal${thumb ? '' : ' no-thumb'}">
       ${thumbBlock}
       <div class="project-card-content">
         <div class="project-heading">${p.icon ? `<span class="project-icon-wrap"><i class="${p.icon} project-icon" aria-hidden="true"></i></span>` : ''}<h3>${esc(tf(p.title))}</h3></div>
