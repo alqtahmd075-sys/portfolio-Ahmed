@@ -227,17 +227,18 @@ function renderProjects(){
       ? `<img class="project-thumb" src="${esc(p.image)}" alt="${esc(tf(p.title))}" loading="lazy" decoding="async">`
       : '';
     const thumbBlock = !thumb ? '' : (p.link
-      ? `<a class="project-thumb-link" href="${esc(p.link)}" target="_blank" rel="noopener">${thumb}</a>`
+      ? `<a class="project-thumb-link" href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="${esc(tf(p.title))}">${thumb}</a>`
       : `<span class="project-thumb-link">${thumb}</span>`);
     return `
-    <div class="glass-card project-card reveal">
+    <article class="glass-card project-card reveal">
       ${thumbBlock}
-      ${p.icon ? `<i class="${p.icon} project-icon"></i>` : ''}
-      <h3>${esc(tf(p.title))}</h3>
-      <p>${esc(tf(p.description))}</p>
-      <div class="project-tags">${(p.tags || []).map(tag => `<span>${esc(tag)}</span>`).join('')}</div>
-      ${p.link ? `<a class="project-link" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(t('visit_project'))} <i class="fas fa-arrow-${document.documentElement.dir === 'rtl' ? 'left' : 'right'}"></i></a>` : ''}
-    </div>`;
+      <div class="project-card-content">
+        <div class="project-heading">${p.icon ? `<span class="project-icon-wrap"><i class="${p.icon} project-icon" aria-hidden="true"></i></span>` : ''}<h3>${esc(tf(p.title))}</h3></div>
+        <p>${esc(tf(p.description))}</p>
+        <div class="project-tags">${(p.tags || []).map(tag => `<span>${esc(tag)}</span>`).join('')}</div>
+        ${p.link ? `<a class="project-link" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(t('visit_project'))} <i class="fas fa-arrow-${document.documentElement.dir === 'rtl' ? 'left' : 'right'}" aria-hidden="true"></i></a>` : ''}
+      </div>
+    </article>`;
   }).join('');
 }
 

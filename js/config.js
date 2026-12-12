@@ -32,35 +32,35 @@ const CONFIG = {
   projects: [
     {
       icon: "fas fa-book-open",
-      image: "assets/images/projects/moqarrarati-shot.svg",
+      image: "",
       title: { ar: "مقرراتي الدراسية — منصة مقررات الجامعة", en: "Moqarrarati — University Courses Platform" },
       description: {
-        ar: "مشروع Full-Stack: منصة مقرراتي الدراسية اللي بستعملها في الكلية، فيها 5 مقررات و9 دكاترة و106 ملف ومحتوى — PDF وعروض تقديمية وتسجيلات صوتية وفيديوهات وروابط لصفحات المقررات على بوابة الجامعة. كل مقرر له صفحة فيها الوصف والدكاترة وعدد المسجلين، وقايمة محتوى بتنزّل منها الملفات، وزرار ملخص بيطلع أهم الجمل والعناوين من نص الملف نفسه، واختبارات بتوقيت ونتيجة وعدد محاولات محدد، وخطة مذاكرة بمواعيد، وصفحة نتائجي اللي بتتسجل تلقائي. الدخول بكود الطالب وكلمة السر، وفيه لوحة تحكم للمشرف تدير المقررات والدكاترة والاختبارات والطلاب والإعلانات، والواجهة عربي من اليمين للشمال ومتوافقة مع الموبايل.",
-        en: "Full-stack project: the course platform I actually use for my college semester, with 5 courses, 9 professors and 106 items of content — PDFs, slide decks, audio recordings, videos and links to each course's page on the university portal. Every course has its own page with the description, the professors and the enrolment count, a content list you can download from, a summary button that pulls the key sentences and headings out of the file's own text, timed quizzes with a pass mark and a capped number of attempts, a study plan with scheduled sessions, and a results page that logs every attempt. Students sign in with their university code and a password, and an admin panel manages courses, professors, quizzes, students and announcements. Fully right-to-left Arabic and mobile-friendly."
+        ar: "منصة دراسية للمعهد تضم مقررات وملفات المحاضرات والامتحانات وخطة للمذاكرة ونتائج الطالب. الموقع يطلب تسجيل الدخول.",
+        en: "A student course platform with course materials, exams, study plans, and results. The site prompts visitors to sign in."
       },
-      tags: ["Node.js", "Express", "SQLite", "REST API", "PDF Summaries", "RTL"],
-      link: "https://moqarrarati-five.vercel.app"
+      tags: ["منصة تعليمية", "Node.js", "RTL"],
+      link: "https://moqarrarati-five.vercel.app/about"
     },
     {
       icon: "fas fa-utensils",
       image: "assets/images/projects/stars-restaurant-shot.svg",
       title: { ar: "مطعم النجوم — موقع مأكولات بحرية", en: "Stars Restaurant — Seafood Restaurant Website" },
       description: {
-        ar: "مشروع تطوير ويب: موقع كامل لمطعم مأكولات بحرية من عشر صفحات، فيه المنيو وصواني العزومات والعروض ومعرض الصور وحجز الطاولات والطلب مع تتبع الطلب والأسئلة الشائعة والتواصل، ولوحة تحكم، وسلة مشتريات بعدّاد في شريط التنقل. الواجهة عربية من اليمين للشمال ومتوافقة مع الموبايل، وبيانات الأطباق والعروض والتقييمات مجمّعة في ملف إعدادات واحد يسهّل التعديل.",
-        en: "Web development project: a ten-page seafood restaurant site with menu, party trays, offers, photo gallery, table reservations, online ordering with order tracking, FAQ, contact and an admin dashboard, plus a shopping cart with a badge in the navbar. Fully right-to-left Arabic and mobile-friendly, with the dishes, offers and reviews kept in one config file so the content is easy to update."
+        ar: "موقع مطعم بحري يضم المنيو والصواني والعروض ومعرض الصور. الطلب مغلق مؤقتاً على النسخة التجريبية.",
+        en: "A seafood restaurant site with a menu, trays, offers, and gallery. Ordering is temporarily closed on this preview."
       },
-      tags: ["HTML", "CSS", "JavaScript", "RTL", "Cart & Orders", "Dashboard"],
-      link: "https://stars-restaurant.vercel.app"
+      tags: ["مطعم", "HTML", "CSS", "JavaScript"],
+      link: "https://stars-restaurant-new.vercel.app"
     },
     {
       icon: "fas fa-prescription-bottle-medical",
-      image: "assets/images/projects/pharmacy-shot.svg",
+      image: "",
       title: { ar: "ALHADY Pharmacy — تطبيق توصيل الأدوية", en: "ALHADY Pharmacy — Medicine Delivery App" },
       description: {
-        ar: "تطبيق ويب كامل لصيدلية الهادي بالعربي من اليمين للشمال ومصمم للموبايل أولًا: كتالوج فيه 84 منتج بصور حقيقية وأسعارهم بالجنيه على 7 أقسام، مع بحث وسلة وشراء لحد تأكيد الطلب ورقم طلب وتتبعه، ورفع روشتة، ودخول بحساب Google، ولوحة إدارة للطلبات والمنتجات والمخزون والروشتات. الواجهة HTML وCSS وJavaScript من غير أي فريمورك، والباك إند Express بواجهة REST API.",
-        en: "A full web app for ALHADY Pharmacy in Arabic, right-to-left and built mobile-first: a real catalogue of 84 products with their own photos and EGP prices across 7 departments, plus search, a working cart and checkout through to order confirmation and tracking, prescription upload, Google sign-in, and an admin dashboard for orders, products, stock and prescriptions. Vanilla HTML, CSS and JavaScript on the front end, with an Express REST API behind it."
+        ar: "تطبيق صيدلية عربي يضم كتالوج منتجات وبحثاً وسلة ورفع الروشتات وتتبع الطلبات. الموقع يطلب تسجيل الدخول.",
+        en: "An Arabic pharmacy app with a product catalogue, search, cart, prescription upload, and order tracking. The site prompts visitors to sign in."
       },
-      tags: ["JavaScript", "Express", "REST API", "RTL", "Cart & Checkout", "Admin Dashboard"],
+      tags: ["صيدلية", "Express", "REST API"],
       link: "https://alhady-pharmacy.vercel.app"
     },
     {
@@ -68,32 +68,32 @@ const CONFIG = {
       image: "assets/images/projects/waziftak-shot.svg",
       title: { ar: "وظفتك — منصة توظيف مصرية", en: "WAZIFTAK — Egyptian Recruitment Platform" },
       description: {
-        ar: "منصة توظيف مصرية: الوظائف المتاحة والشركات المسجلة، والتقديم على الوظيفة من الموقع، مع حساب للمستخدم. الواجهة عربي مع تبديل للإنجليزي.",
-        en: "An Egyptian recruitment platform: available jobs and registered companies, applications from the site, and a user account. Arabic interface with an English toggle."
+        ar: "منصة توظيف مصرية للبحث عن الوظائف ومتابعة التقديمات مع واجهة عربية وإنجليزية.",
+        en: "An Egyptian recruitment platform for finding jobs and tracking applications, with Arabic and English interfaces."
       },
-      tags: ["HTML", "CSS", "JavaScript", "REST API", "RTL"],
+      tags: ["توظيف", "وظائف", "RTL"],
       link: "https://waziftak.vercel.app"
     },
     {
       icon: "fas fa-chart-pie",
       image: "assets/images/projects/insightiq-shot.svg",
-      title: { ar: "InsightIQ", en: "InsightIQ" },
+      title: { ar: "InsightIQ — لوحة تحليل البيانات", en: "InsightIQ — Analytics Dashboard" },
       description: {
-        ar: "مشروع Business Intelligence / تحليل بيانات بيركز على تحويل البيانات الخام للوحة معلومات واحدة واضحة تدعم اتخاذ القرار. الشغل بيبدأ بتنظيف البيانات وربط الجداول وبناء المقاييس، وبعدها لوحة فيها مؤشرات الأداء الرئيسية (KPI) للإيراد وعدد الطلبات ومتوسط السلة وتنبيهات المخزون، واتجاه الإيراد شهر بشهر، وتوزيع المبيعات على الأقسام، وحركة المخزون لكل فرع، مع فلاتر تفاعلية تخلي صاحب القرار يوصل للسبب ورا أي رقم في ثواني بدل تقارير ورقية.",
-        en: "A business intelligence and data analysis project that turns raw data into one clear dashboard built for decisions. The work starts with cleaning and modelling the data and defining the measures, then a dashboard with KPI cards for revenue, orders, average basket and stock alerts, a month-by-month revenue trend, a sales split by category, stock movement per branch, and interactive filters that let a decision maker see the reason behind any number in seconds instead of reading static reports."
+        ar: "لوحة تفاعلية لتحليل المبيعات والمخزون على بيانات متجر منشورة، مع فلاتر وشرح للمصدر.",
+        en: "An interactive sales and inventory dashboard using a published retail dataset, with filters and source notes."
       },
-      tags: ["Data Analysis", "Power BI", "Dashboards"],
+      tags: ["تحليل بيانات", "لوحات معلومات", "SQL"],
       link: "https://insightiq-seven.vercel.app"
     },
     {
       icon: "fas fa-car-side",
-      image: "assets/images/projects/elkot-automotive-shot.svg",
-      title: { ar: "El Kot Automotive Palace — معرض سيارات فاخرة", en: "El Kot Automotive Palace — Luxury Car Dealership" },
+      image: "",
+      title: { ar: "El Kot Automotive Palace — معرض سيارات", en: "El Kot Automotive Palace — Car Dealership" },
       description: {
-        ar: "مشروع Full-Stack: منصة كاملة لمعرض سيارات فاخرة بالعربي، فيها معرض بـ 12 عربية بفلاتر بحث وترتيب، وصفحة تفاصيل لكل عربية بمعرض صور والألوان والمواصفات، وسلة وشراء بـ 3 خطوات وأربع طرق دفع، وتتبع الطلب برقمه، وتسجيل دخول بـ JWT، ولوحة تحكم للأدمن لإدارة السيارات والطلبات والرسائل والعملاء. الواجهة HTML وCSS وJavaScript من غير أي فريمورك، والباك إند Node.js وExpress وقاعدة بيانات SQLite، ومتوافقة مع الموبايل وبالعربي من اليمين للشمال.",
-        en: "Full-stack project: a complete luxury car dealership platform in Arabic, with a 12-car catalogue with search and sorting, a detail page per car with gallery, colours and specs, a three-step cart and checkout with four payment methods, order tracking by number, JWT authentication, and an admin dashboard for cars, orders, messages and customers. Vanilla HTML, CSS and JavaScript on the front end, Node.js, Express and SQLite on the back end, fully right-to-left and mobile-friendly."
+        ar: "واجهة معرض سيارات تعرض السيارات والمواصفات والصور. الموقع يطلب تسجيل الدخول عند الفتح المباشر.",
+        en: "A car dealership interface for vehicle listings, specs, and photos. The live site currently prompts for sign-in."
       },
-      tags: ["Node.js", "Express", "SQLite", "REST API", "JWT", "RTL"],
+      tags: ["معرض سيارات", "Node.js", "Express"],
       link: "https://elkot-automotive-palace.vercel.app"
     },
     {
@@ -101,10 +101,10 @@ const CONFIG = {
       image: "assets/images/projects/timebank-shot.svg",
       title: { ar: "بنك الوقت والمهارات", en: "Time & Skills Bank" },
       description: {
-        ar: "مشروع تخرج: منصة تبادل مهارات بين طلاب الجامعة، ساعة تعليم = ساعة تعلّم بدون أي مقابل مادي. الطالب بيعلّم مهارة عشان يكسب ساعات، ويصرفها في تعلّم مهارة تانية. فيها مطابقة بين المعلّم والمتعلّم على أساس المهارات والمواعيد والتقييم، ومحفظة ساعات، وحجز جلسات، ومحادثة، وتقييمات، ولوحة إدارة. تسع شاشات وتسع جداول بيانات، عربي بالكامل و RTL وموبايل أولًا، مبنية بـ Node.js و Express على قاعدة بيانات SQLite مستضافة على Turso.",
-        en: "Graduation project: a skill-swap platform for university students where one hour taught earns one hour learned, with no money involved. Matching by skills, availability and rating, an hours wallet, session booking, chat, reviews and an admin panel. Nine screens and nine tables, fully Arabic RTL and mobile-first, built with Node.js and Express on a SQLite database hosted on Turso."
+        ar: "منصة لتبادل المهارات بين الطلاب، حيث تقابل ساعة التعليم ساعة تعلّم.",
+        en: "A student skill-exchange platform where one hour of teaching earns one hour of learning."
       },
-      tags: ["Graduation Project", "Node.js", "Express", "Turso", "RTL", "Matching"],
+      tags: ["مشروع تخرج", "مهارات", "Turso"],
       link: "https://timebank-phi-sepia.vercel.app"
     },
     {
@@ -112,10 +112,10 @@ const CONFIG = {
       image: "assets/images/projects/vetcare-shot.svg",
       title: { ar: "ڤيت كير — عيادة بيطرية وصيدلية حيوانات", en: "Vet Care — Veterinary Clinic & Pet Pharmacy" },
       description: {
-        ar: "تطبيق عيادة بيطرية: متجر منتجات للحيوانات الأليفة، وملف لكل حيوان بيتابع تطعيماته ومواعيده، وحجز مواعيد العيادة. الواجهة عربي من اليمين للشمال ومتوافقة مع الموبايل.",
-        en: "Vet clinic app: a pet products store, a file for each animal that keeps its vaccines and appointments, and clinic booking. Arabic right-to-left and mobile-friendly."
+        ar: "تطبيق عيادة بيطرية لإدارة ملفات الحيوانات الأليفة ومواعيدها وتطعيماتها، مع متجر للمنتجات.",
+        en: "A veterinary clinic app for pet records, appointments, and vaccinations, with a pet product store."
       },
-      tags: ["HTML", "CSS", "JavaScript", "RTL", "Pet Profiles", "Booking"],
+      tags: ["رعاية بيطرية", "متجر", "مواعيد"],
       link: "https://vetcare-lake.vercel.app"
     }
   ]
