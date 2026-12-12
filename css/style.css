@@ -444,3 +444,18 @@ a[aria-disabled="true"]{cursor:not-allowed;opacity:.55;transform:none;box-shadow
 [data-theme="light"] .cv-stage iframe{box-shadow:0 10px 30px rgba(15,23,42,.15)}
 
 
+
+/* ---- 2026-12-12 UI audit fixes ---- */
+/* 1) duplicate roles line: typewriter and static subtitle said the same thing */
+.hero-subtitle{display:none}
+.typewriter{font-size:clamp(1.1rem,2vw,1.5rem);font-weight:500;color:var(--text-soft);min-height:2.2rem;margin-bottom:1.2rem}
+/* 2) certificate images were cropped to a strip: show the whole certificate */
+.cert-img-container{height:auto;aspect-ratio:4/3;background:#fff;border-bottom:1px solid var(--border-color)}
+.cert-img-container img{object-fit:contain;object-position:center;background:#fff}
+[data-theme="dark"] .cert-img-container{background:#f7f7f8}
+/* 3) 31 certificates made a 25,000px page on mobile: collapse with a show-all control */
+.cert-grid.cert-collapsed .cert-card:nth-child(n+10){display:none}
+.cert-more-wrap{display:flex;justify-content:center;margin-top:2rem}
+.cert-more-btn{min-width:260px;justify-content:center}
+.cert-grid.cert-collapsed .cert-card{animation:none}
+@media(max-width:600px){.cert-grid.cert-collapsed .cert-card:nth-child(n+7){display:none}}

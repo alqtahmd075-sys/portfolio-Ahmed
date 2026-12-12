@@ -625,3 +625,25 @@ document.addEventListener('DOMContentLoaded', () => {
   if (dl) { dl.href = CONFIG.cv.file; dl.setAttribute('download', CONFIG.cv.downloadName); }
 });
 
+
+/* ---- UI audit: collapse the long certificate list ---- */
+(function(){
+  function init(){
+    var grid = document.getElementById('cert-grid');
+    var btn = document.getElementById('cert-more-btn');
+    var label = document.getElementById('cert-more-label');
+    if(!grid || !btn) return;
+    var total = grid.children.length;
+    if(total <= 9){ return; }
+    grid.classList.add('cert-collapsed');
+    btn.hidden = false;
+    var open = false;
+    btn.addEventListener('click', function(){
+      open = !open;
+      grid.classList.toggle('cert-collapsed', !open);
+      if(label){ label.textContent = open ? 'عرض أقل' : 'عرض كل الشهادات'; }
+      if(!open){ grid.scrollIntoView({block:'start'}); }
+    });
+  }
+  window.addEventListener('load', function(){ setTimeout(init, 250); setTimeout(init, 1200); }, {once:true});
+})();
