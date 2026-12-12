@@ -32,7 +32,7 @@ const CONFIG = {
   projects: [
     {
       icon: "fas fa-book-open",
-      image: "",
+      image: "assets/images/projects/moqarrarati-app.svg",
       title: { ar: "مقرراتي الدراسية — منصة مقررات الجامعة", en: "Moqarrarati — University Courses Platform" },
       description: {
         ar: "منصة دراسية للمعهد تضم مقررات وملفات المحاضرات والامتحانات وخطة للمذاكرة ونتائج الطالب. الموقع يطلب تسجيل الدخول.",
@@ -54,7 +54,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-prescription-bottle-medical",
-      image: "",
+      image: "assets/images/projects/pharmacy-shot.svg",
       title: { ar: "ALHADY Pharmacy — تطبيق توصيل الأدوية", en: "ALHADY Pharmacy — Medicine Delivery App" },
       description: {
         ar: "تطبيق صيدلية عربي يضم كتالوج منتجات وبحثاً وسلة ورفع الروشتات وتتبع الطلبات. الموقع يطلب تسجيل الدخول.",
@@ -87,7 +87,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-car-side",
-      image: "",
+      image: "assets/images/projects/elkot-automotive-shot.svg",
       title: { ar: "El Kot Automotive Palace — معرض سيارات", en: "El Kot Automotive Palace — Car Dealership" },
       description: {
         ar: "واجهة معرض سيارات تعرض السيارات والمواصفات والصور. الموقع يطلب تسجيل الدخول عند الفتح المباشر.",
