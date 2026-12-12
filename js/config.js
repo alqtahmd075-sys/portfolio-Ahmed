@@ -16,6 +16,9 @@ const PLACEHOLDER_IMG = "data:image/svg+xml;charset=utf-8," + encodeURIComponent
 
 const CONFIG = {
 
+  /* ---------- بصمة البناء: تُحدَّث تلقائياً بسكربت scripts/stamp-build.sh قبل كل رفع ---------- */
+  build: "20261212-204049",
+
   /* ---------- ملف CV ---------- */
   cv: {
     file: "assets/cv/4-Ahmed-Mahmoud-CV.pdf",
@@ -120,6 +123,13 @@ const CONFIG = {
     }
   ]
 };
+/* يضيف بصمة البناء إلى مسار أي صورة محلية حتى لا تُخدم نسخة قديمة من الكاش */
+CONFIG.asset = function (path) {
+  if (!path || typeof path !== "string") return path;
+  if (path.startsWith("data:") || /^https?:/i.test(path)) return path;
+  return path + (path.indexOf("?") === -1 ? "?" : "&") + "v=" + CONFIG.build;
+};
+
 
 CONFIG.certificates = [
   /* لإضافة شهادة جديدة: انسخ عنصرًا بنفس الحقول داخل المصفوفة.

@@ -224,7 +224,7 @@ function renderProjects(){
   if (!wrap) return;
   wrap.innerHTML = CONFIG.projects.map(p => {
     const thumb = p.image
-      ? `<img class="project-thumb" src="${esc(p.image)}" alt="${esc(tf(p.title))}" loading="lazy" decoding="async">`
+      ? `<img class="project-thumb" src="${esc(CONFIG.asset(p.image))}" alt="${esc(tf(p.title))}" loading="lazy" decoding="async">`
       : '';
     const thumbBlock = !thumb ? '' : (p.link
       ? `<a class="project-thumb-link" href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="${esc(tf(p.title))}">${thumb}</a>`
@@ -254,7 +254,7 @@ function renderCerts(){
     return `
     <div class="glass-card cert-card reveal">
       <div class="cert-img-container">
-        <img src="${c.image ? esc(c.image) : makePlaceholder(tf(c.title))}" alt="${esc(tf(c.title))}" loading="lazy"
+        <img src="${c.image ? esc(CONFIG.asset(c.image)) : makePlaceholder(tf(c.title))}" alt="${esc(tf(c.title))}" loading="lazy"
              onerror="imgFallback(this)"
              onclick="openCertImage(${i})">
       </div>
@@ -281,7 +281,7 @@ function openCertModal(i){
   if (!c) return;
   const link = c.certificateLink ? esc(c.certificateLink) : '';
   $('#cert-modal-card').innerHTML = `
-    <img src="${c.image ? esc(c.image) : makePlaceholder(tf(c.title))}" alt="${esc(tf(c.title))}"
+    <img src="${c.image ? esc(CONFIG.asset(c.image)) : makePlaceholder(tf(c.title))}" alt="${esc(tf(c.title))}"
          onerror="imgFallback(this)">
     <h3>${esc(tf(c.title))}</h3>
     <p class="cert-org"><i class="fas fa-building"></i> ${esc(tf(c.organization))}</p>
@@ -310,7 +310,7 @@ function renderGallery(){
   const items = activeFilter === 'all' ? CONFIG.gallery.items : CONFIG.gallery.items.filter(it => it.category === activeFilter);
   gWrap.innerHTML = items.map((it, i) => `
     <figure class="gallery-item" data-index="${CONFIG.gallery.items.indexOf(it)}" tabindex="0" role="button" aria-label="${esc(tf(it.title))}">
-      <img src="${it.image ? esc(it.image) : makePlaceholder(tf(it.title))}" alt="${esc(tf(it.title))}" loading="lazy"
+      <img src="${it.image ? esc(CONFIG.asset(it.image)) : makePlaceholder(tf(it.title))}" alt="${esc(tf(it.title))}" loading="lazy"
            onerror="imgFallback(this)">
       <figcaption class="g-overlay"><h3>${esc(tf(it.title))}</h3><p>${esc(tf(it.description))}</p></figcaption>
     </figure>`).join('');
@@ -356,7 +356,7 @@ function openProfileLightbox(){
 function openCertImage(i){
   const c = CONFIG.certificates[i];
   if (!c) return;
-  lbList = CONFIG.certificates.map(x => ({ src: x.image || makePlaceholder(tf(x.title)), title: tf(x.title), desc: tf(x.organization) }));
+  lbList = CONFIG.certificates.map(x => ({ src: x.image ? CONFIG.asset(x.image) : makePlaceholder(tf(x.title)), title: tf(x.title), desc: tf(x.organization) }));
   lbIndex = i;
   showLb();
   $('#lightbox').classList.add('open');
@@ -400,7 +400,7 @@ function updateLbChevrons(){
 function openGalleryLightbox(configIndex){
   const it = CONFIG.gallery.items[configIndex];
   if (!it) return;
-  lbList = CONFIG.gallery.items.map(g => ({ src: g.image || makePlaceholder(tf(g.title)), title: tf(g.title), desc: tf(g.description) }));
+  lbList = CONFIG.gallery.items.map(g => ({ src: g.image ? CONFIG.asset(g.image) : makePlaceholder(tf(g.title)), title: tf(g.title), desc: tf(g.description) }));
   lbIndex = configIndex;
   showLb();
   $('#lightbox').classList.add('open');
