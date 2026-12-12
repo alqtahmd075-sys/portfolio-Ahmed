@@ -17,7 +17,7 @@ const PLACEHOLDER_IMG = "data:image/svg+xml;charset=utf-8," + encodeURIComponent
 const CONFIG = {
 
   /* ---------- بصمة البناء: تُحدَّث تلقائياً بسكربت scripts/stamp-build.sh قبل كل رفع ---------- */
-  build: "20261212-204049",
+  build: "20261212-204853",
 
   /* ---------- ملف CV ---------- */
   cv: {
@@ -35,7 +35,7 @@ const CONFIG = {
   projects: [
     {
       icon: "fas fa-book-open",
-      image: "assets/images/projects/moqarrarati-app.svg",
+      image: "assets/images/projects/moqarrarati.png",
       title: { ar: "مقرراتي الدراسية — منصة مقررات الجامعة", en: "Moqarrarati — University Courses Platform" },
       description: {
         ar: "منصة دراسية للمعهد تضم مقررات وملفات المحاضرات والامتحانات وخطة للمذاكرة ونتائج الطالب. الموقع يطلب تسجيل الدخول.",
@@ -46,7 +46,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-utensils",
-      image: "assets/images/projects/stars-restaurant-shot.svg",
+      image: "assets/images/projects/stars-restaurant.png",
       title: { ar: "مطعم النجوم — موقع مأكولات بحرية", en: "Stars Restaurant — Seafood Restaurant Website" },
       description: {
         ar: "موقع مطعم بحري يضم المنيو والصواني والعروض ومعرض الصور. الطلب مغلق مؤقتاً على النسخة التجريبية.",
@@ -57,7 +57,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-prescription-bottle-medical",
-      image: "assets/images/projects/pharmacy-shot.svg",
+      image: "assets/images/projects/alhady-pharmacy.png",
       title: { ar: "ALHADY Pharmacy — تطبيق توصيل الأدوية", en: "ALHADY Pharmacy — Medicine Delivery App" },
       description: {
         ar: "تطبيق صيدلية عربي يضم كتالوج منتجات وبحثاً وسلة ورفع الروشتات وتتبع الطلبات. الموقع يطلب تسجيل الدخول.",
@@ -68,7 +68,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-briefcase",
-      image: "assets/images/projects/waziftak-shot.svg",
+      image: "assets/images/projects/waziftak.png",
       title: { ar: "وظفتك — منصة توظيف مصرية", en: "WAZIFTAK — Egyptian Recruitment Platform" },
       description: {
         ar: "منصة توظيف مصرية للبحث عن الوظائف ومتابعة التقديمات مع واجهة عربية وإنجليزية.",
@@ -79,7 +79,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-chart-pie",
-      image: "assets/images/projects/insightiq-shot.svg",
+      image: "assets/images/projects/insightiq.png",
       title: { ar: "InsightIQ — لوحة تحليل البيانات", en: "InsightIQ — Analytics Dashboard" },
       description: {
         ar: "لوحة تفاعلية لتحليل المبيعات والمخزون على بيانات متجر منشورة، مع فلاتر وشرح للمصدر.",
@@ -90,7 +90,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-car-side",
-      image: "assets/images/projects/elkot-automotive-shot.svg",
+      image: "assets/images/projects/elkot.png",
       title: { ar: "El Kot Automotive Palace — معرض سيارات", en: "El Kot Automotive Palace — Car Dealership" },
       description: {
         ar: "واجهة معرض سيارات تعرض السيارات والمواصفات والصور. الموقع يطلب تسجيل الدخول عند الفتح المباشر.",
@@ -101,7 +101,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-graduation-cap",
-      image: "assets/images/projects/timebank-shot.svg",
+      image: "assets/images/projects/timebank.png",
       title: { ar: "بنك الوقت والمهارات", en: "Time & Skills Bank" },
       description: {
         ar: "منصة لتبادل المهارات بين الطلاب، حيث تقابل ساعة التعليم ساعة تعلّم.",
@@ -112,7 +112,7 @@ const CONFIG = {
     },
     {
       icon: "fas fa-paw",
-      image: "assets/images/projects/vetcare-shot.svg",
+      image: "assets/images/projects/vetcare.png",
       title: { ar: "ڤيت كير — عيادة بيطرية وصيدلية حيوانات", en: "Vet Care — Veterinary Clinic & Pet Pharmacy" },
       description: {
         ar: "تطبيق عيادة بيطرية لإدارة ملفات الحيوانات الأليفة ومواعيدها وتطعيماتها، مع متجر للمنتجات.",
