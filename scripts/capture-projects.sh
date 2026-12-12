@@ -27,11 +27,20 @@ PROJECTS=(
   "vetcare|https://vetcare-lake.vercel.app"
 )
 
+# These two show only a login screen to a visitor. Their card images are real
+# signed-in captures taken by hand from the cloud browser, so the script leaves
+# them alone unless FORCE=1 is set (which would put the login screen back).
+LOGIN_GATED=(moqarrarati elkot)
+
 mkdir -p assets/images/projects
 fail=0
 for entry in "${PROJECTS[@]}"; do
   slug="${entry%%|*}"
   url="${entry#*|}"
+  if [ "${FORCE:-0}" != "1" ] && printf '%s\n' "${LOGIN_GATED[@]}" | grep -qx "$slug"; then
+    printf 'skip %-18s login-gated, keeping the signed-in capture\n' "$slug"
+    continue
+  fi
   out="assets/images/projects/${slug}.png"
   if "$CHROME" --headless --disable-gpu --hide-scrollbars \
        --window-size="${WIDTH},${HEIGHT}" --virtual-time-budget="${WAIT_MS}" \

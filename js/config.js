@@ -17,7 +17,7 @@ const PLACEHOLDER_IMG = "data:image/svg+xml;charset=utf-8," + encodeURIComponent
 const CONFIG = {
 
   /* ---------- بصمة البناء: تُحدَّث تلقائياً بسكربت scripts/stamp-build.sh قبل كل رفع ---------- */
-  build: "20261212-204853",
+  build: "20261212-205356",
 
   /* ---------- ملف CV ---------- */
   cv: {
