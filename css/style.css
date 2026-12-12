@@ -459,3 +459,7 @@ a[aria-disabled="true"]{cursor:not-allowed;opacity:.55;transform:none;box-shadow
 .cert-more-btn{min-width:260px;justify-content:center}
 .cert-grid.cert-collapsed .cert-card{animation:none}
 @media(max-width:600px){.cert-grid.cert-collapsed .cert-card:nth-child(n+7){display:none}}
+
+/* شهادات بيضاء على خلفية فاتحة تبان كصفحة، مش كارت فاضي */
+.cert-img-container{background:#e8ebee!important}
+.cert-img-container img{background:#fff;box-shadow:inset 0 0 0 1px rgba(15,23,42,.08)}
