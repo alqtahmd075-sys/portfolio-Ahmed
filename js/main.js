@@ -106,7 +106,7 @@ const I18N = {
     gallery_title: "Special Moments",
     contact_title: "Contact Me", contact_info: "Contact Information",
     contact_phone: "Call me directly", contact_email: "Email",
-    contact_location: "Current location", contact_location_val: "Shubra El-Kheima, Belbeis, Sharqia, Egypt",
+    contact_location: "Current location", contact_location_val: "Shubra El-Nakhla, Belbeis, Sharqia, Egypt",
     contact_msg_t: "Send me a quick message",
     contact_msg: "I'm always ready for new opportunities, freelance projects, or to discuss smart design and development ideas. Reach out through any channel below!",
     contact_email_btn: "Email me now",
@@ -413,13 +413,6 @@ function lbZoomIn(){ lbZoomLevel = Math.min(4, lbZoomLevel + 0.25); lbApplyZoom(
 function lbZoomOut(){ lbZoomLevel = Math.max(0.5, lbZoomLevel - 0.25); lbApplyZoom(); }
 function lbZoomReset(){ lbZoomLevel = 1; lbApplyZoom(); }
 
-/* ---------- CV Viewer ---------- */
-let cvZoomLevel = 1;
-function closeCvViewer(){ $('#cv-modal').classList.remove('open'); document.body.classList.remove('no-scroll'); }
-function cvZoom(delta){ cvZoomLevel = Math.max(0.5, Math.min(2.5, cvZoomLevel + delta)); $('#cv-frame').style.transform = 'scale(' + cvZoomLevel + ')'; }
-function cvZoomReset(){ cvZoomLevel = 1; $('#cv-frame').style.transform = 'scale(1)'; }
-/* CV button is a plain link to the PDF */
-
 /* ---------- Mobile menu ---------- */
 const navLinks = $('.nav-links');
 $('#menu-toggle').addEventListener('click', () => navLinks.classList.toggle('open'));
@@ -428,13 +421,12 @@ $$('.nav-links a').forEach(a => a.addEventListener('click', () => navLinks.class
 /* ---------- Close modals on backdrop / Escape ---------- */
 $$('.modal').forEach(m => m.addEventListener('click', e => {
   if (e.target === m) {
-    if (m.id === 'cv-modal') closeCvViewer();
-    else if (m.id === 'cert-modal') closeCertModal();
+    if (m.id === 'cert-modal') closeCertModal();
     else closeLightbox();
   }
 }));
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') { closeLightbox(); closeCertModal(); closeCvViewer(); }
+  if (e.key === 'Escape') { closeLightbox(); closeCertModal(); }
   if ($('#lightbox').classList.contains('open')) {
     const rtl = document.documentElement.dir === 'rtl';
     if (e.key === 'ArrowLeft') lbNav(rtl ? 1 : -1);
@@ -620,15 +612,18 @@ document.addEventListener('DOMContentLoaded', () => {
   typeLoop();
   initRain();
   initScrollSpy();
-  // ضع رابط تحميل CV من config
-  const dl = $('#cv-download');
-  if (dl) { dl.href = CONFIG.cv.file; dl.setAttribute('download', CONFIG.cv.downloadName); }
+  // اربط زر السيرة الذاتية بالملف من config
+  const cvBtn = $('#cv-open-btn');
+  if (cvBtn) { cvBtn.href = CONFIG.cv.file; }
 });
 
 
 /* ---- UI audit: collapse the long certificate list ---- */
 (function(){
+  var inited = false;
   function init(){
+    if (inited) { return; }
+    inited = true;
     var grid = document.getElementById('cert-grid');
     var btn = document.getElementById('cert-more-btn');
     var label = document.getElementById('cert-more-label');
