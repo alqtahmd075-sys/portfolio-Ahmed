@@ -77,7 +77,7 @@
             </div>
 
             <div class="hero-cta">
-                <a class="btn btn-primary" id="cv-open-btn" href="assets/cv/4-Ahmed-Mahmoud-CV.pdf" target="_blank" rel="noopener">
+                <a class="btn btn-primary" id="cv-open-btn" href="assets/cv/4-Ahmed-Mahmoud-CV.pdf" target="_blank" rel="noopener noreferrer">
                     <i class="fas fa-file-pdf"></i> <span data-i18n="view_cv">عرض السيرة الذاتية</span>
                 </a>
                 <a href="#projects" class="btn btn-outline">
@@ -262,26 +262,7 @@
         <div class="cert-modal-card glass-card" id="cert-modal-card"></div>
     </div>
 
-    <!-- ================= CV VIEWER MODAL ================= -->
-    <div id="cv-modal" class="modal cv-modal" aria-hidden="true">
-        <div class="cv-toolbar">
-            <h3><i class="fas fa-file-pdf"></i> <span data-i18n="cv_title">السيرة الذاتية — Ahmed Elkot</span></h3>
-            <div class="cv-tools">
-                <button onclick="cvZoom(0.15)" aria-label="Zoom In"><i class="fas fa-magnifying-glass-plus"></i></button>
-                <button onclick="cvZoom(-0.15)" aria-label="Zoom Out"><i class="fas fa-magnifying-glass-minus"></i></button>
-                <button onclick="cvZoomReset()" aria-label="Reset"><i class="fas fa-arrows-rotate"></i></button>
-                <a id="cv-download" class="cv-dl" href="assets/cv/4-Ahmed-Mahmoud-CV.pdf" download="Ahmed-Mahmoud-CV.pdf">
-                    <i class="fas fa-download"></i> <span data-i18n="cv_download">تحميل CV</span>
-                </a>
-                <button class="cv-close" onclick="closeCvViewer()" aria-label="Close"><i class="fas fa-xmark"></i></button>
-            </div>
-        </div>
-        <div class="cv-stage" id="cv-stage">
-            <iframe id="cv-frame" src="" title="CV Viewer"></iframe>
-        </div>
-    </div>
-
-    <!-- Scripts -->
+<!-- Scripts -->
     <script src="js/config.js?v=20261212-2348"></script>
     <script src="js/main.js?v=20261212-2348"></script>
     <script src="js/live.js"></script>
